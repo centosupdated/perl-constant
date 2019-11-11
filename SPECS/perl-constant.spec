@@ -9,7 +9,7 @@
 
 Name:           perl-constant
 Version:        1.33
-Release:        1000%{?dist}
+Release:        1001%{?dist}
 Summary:        Perl pragma to declare constants
 License:        GPL+ or Artistic
 Group:          Development/Libraries
@@ -77,6 +77,9 @@ make test
 %{_mandir}/man3/*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 1.33-1001
+- Rebuild with enable hardening (bug #1636329)
+
 * Thu Aug 23 2018 Petr Pisar <ppisar@redhat.com> - 1.33-1000
 - Increase release not to clash with perl-bootstrap:5.24 subpackages
   (bug #1620196)
